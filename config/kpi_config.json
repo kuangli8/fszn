@@ -1,0 +1,36 @@
+{
+  "kpi_definitions": {
+    "completion_rate": {
+      "name": "完成率",
+      "formula": "实际出货量 / 目标出货量 × 100%",
+      "type": "percentage"
+    },
+    "growth_rate": {
+      "name": "增长率",
+      "formula": "(本期 - 上期) / 上期 × 100%",
+      "type": "percentage"
+    },
+    "catering_completion_rate": {
+      "name": "核心餐饮产品完成率",
+      "formula": "餐饮产品实际出货量 / 餐饮产品目标出货量 × 100%",
+      "type": "percentage"
+    }
+  },
+  "report_types": {
+    "daily": {
+      "name": "日报表",
+      "metrics": ["completion_rate", "growth_rate", "catering_completion_rate"],
+      "dimensions": ["region", "office"]
+    },
+    "weekly": {
+      "name": "周报表",
+      "metrics": ["completion_rate", "growth_rate", "catering_completion_rate"],
+      "dimensions": ["region", "office"]
+    },
+    "monthly": {
+      "name": "月报表",
+      "metrics": ["completion_rate", "growth_rate", "catering_completion_rate"],
+      "dimensions": ["region", "office"]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "regions": [
+    {"id": "R01", "name": "佛山大区一"},
+    {"id": "R02", "name": "佛山大区二"},
+    {"id": "R03", "name": "佛山大区三"},
+    {"id": "R04", "name": "佛山大区四"}
+  ],
+  "offices": [
+    {"id": "O001", "name": "办事处1", "region": "R01"},
+    {"id": "O002", "name": "办事处2", "region": "R01"},
+    {"id": "O003", "name": "办事处3", "region": "R01"},
+    {"id": "O004", "name": "办事处4", "region": "R02"},
+    {"id": "O005", "name": "办事处5", "region": "R02"},
+    {"id": "O006", "name": "办事处6", "region": "R02"},
+    {"id": "O007", "name": "办事处7", "region": "R03"},
+    {"id": "O008", "name": "办事处8", "region": "R03"},
+    {"id": "O009", "name": "办事处9", "region": "R03"},
+    {"id": "O010", "name": "办事处10", "region": "R04"},
+    {"id": "O011", "name": "办事处11", "region": "R04"},
+    {"id": "O012", "name": "办事处12", "region": "R04"}
+  ],
+  "paths": {
+    "input": "data/input",
+    "output": "data/output",
+    "templates": "templates",
+    "logs": "logs"
+  },
+  "report_schedule": {
+    "daily": "18:00",
+    "weekly": "09:00",
+    "monthly": "09:00"
+  }
+}
